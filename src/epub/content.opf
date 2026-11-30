@@ -76,6 +76,7 @@
 		<meta property="role" refines="#editor" scheme="marc:relators">edt</meta>
 		<dc:contributor id="transcriber-1">Gary R. Young</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Young, Gary R.</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">G. R. Young</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">David Widger</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Widger, David</meta>
